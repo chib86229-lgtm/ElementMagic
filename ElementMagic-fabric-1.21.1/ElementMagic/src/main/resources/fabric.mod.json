@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "elementmagic",
+  "version": "${version}",
+  "name": "Element Magic (Test)",
+  "description": "Ma phap he Lua / Bang, random do hiem, vung (domain).",
+  "authors": ["User"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.elementmagic.ElementMagic"],
+    "client": ["dev.elementmagic.ElementMagicClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
