@@ -3,6 +3,9 @@ on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ElementMagic-fabric-1.21.1/ElementMagic
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -16,4 +19,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: elementmagic-jar
-          path: build/libs/*.jar
+          path: ElementMagic-fabric-1.21.1/ElementMagic/build/libs/*.jar
